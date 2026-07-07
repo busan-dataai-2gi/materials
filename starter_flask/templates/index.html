@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>나의 첫 웹 서비스</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>🚀 나의 첫 웹 서비스</h1>
+    <!-- 아래 겹중괄호(message를 감싼 기호)는 파이썬(app.py)이 보내준 값이 들어오는 자리예요 -->
+    <p class="msg">{{ message }}</p>
+    <p class="todo">이제 Claude에게 물어보세요: "이 페이지를 멋지게 꾸며줘!"</p>
+  </main>
+</body>
+</html>
